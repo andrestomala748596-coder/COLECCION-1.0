@@ -18,7 +18,7 @@
     "URLS_OKRU": [
       "https://ok.ru/video/6989191187061"
     ],
-    "URL_DIRECTA": "https://ok6-7.vkuser.net/?expires=1796050722361&srcIp=172.212.205.19&pr=10&srcAg=CHROME&ms=95.142.206.134&type=5&sig=vOzRMTbBOvU&ct=0&urls=178.237.23.79%3B185.226.55.68&clientType=0&zs=43&id=5957255957109"
+    "URL_DIRECTA": "https://vd567.okcdn.ru/?expires=1796082200557&srcIp=20.163.63.244&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.79&type=5&sig=QAQqGCigKX4&ct=0&urls=95.163.35.125&clientType=0&zs=43&id=5957255957109&rjr=8"
   },
   {
     "CATEGORIA": "INUYASHA",
@@ -39,7 +39,7 @@
     "URLS_OKRU": [
       "https://ok.ru/video/6989304564341"
     ],
-    "URL_DIRECTA": "https://vd377.okcdn.ru/?expires=1796050725746&srcIp=172.212.205.19&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.82&type=3&sig=2neAqSIR77M&ct=0&urls=178.237.23.41&clientType=0&zs=43&id=5957341416053&rjr=8"
+    "URL_DIRECTA": "https://vd377.okcdn.ru/?expires=1796082203781&srcIp=20.163.63.244&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.82&type=3&sig=dl5cNWmMX8k&ct=0&urls=178.237.23.41&clientType=0&zs=43&id=5957341416053&rjr=8"
   },
   {
     "CATEGORIA": "INUYASHA",
@@ -60,7 +60,7 @@
     "URLS_OKRU": [
       "https://ok.ru/video/6989331827317"
     ],
-    "URL_DIRECTA": "https://vd636.okcdn.ru/?expires=1796050729870&srcIp=172.212.205.19&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.33&type=5&sig=j0S-zE0APPM&ct=0&urls=176.112.172.28&clientType=0&zs=43&id=5957421304437&rjr=8"
+    "URL_DIRECTA": "https://vd636.okcdn.ru/?expires=1796082207235&srcIp=20.163.63.244&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.33&type=5&sig=-sHKje5Art0&ct=0&urls=185.226.55.44&clientType=0&zs=43&id=5957421304437&rjr=8"
   },
   {
     "CATEGORIA": "INUYASHA",
@@ -81,6 +81,6 @@
     "URLS_OKRU": [
       "https://ok.ru/video/6989373770357"
     ],
-    "URL_DIRECTA": ""
+    "URL_DIRECTA": "https://vd684.okcdn.ru/?expires=1796082211589&srcIp=20.163.63.244&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.0&type=5&sig=r3J2inRXUNY&ct=0&urls=185.180.203.125&clientType=0&zs=43&id=5957528455797&rjr=8"
   }
 ]
