@@ -18,7 +18,7 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7446969977476"
     ],
-    "URL_DIRECTA": "https://vd451.okcdn.ru/expires/1796082792806/clientType/0/srcIp/20.163.63.244/type/2/mid/7446969977476/id/6714834684548/ms/185.180.203.55/zs/43/srcAg/CHROME/urls/176.112.172.99/oq/0/pr/10/ct/28/sig/VJs51am-Xzk/ondemand/CISV2Nq2wwESFAiEldjatsMBEISV2Nq2wwEYAiABGhQIhJXY2rbDARCEldjatsMBGAIgAiAEKAMwAzgCeMgRgAEE_4sU-8uT8TQ/fn/track.m3u8"
+    "URL_DIRECTA": "https://vd451.okcdn.ru/expires/1796104044028/clientType/0/srcIp/52.190.182.114/type/2/mid/7446969977476/id/6714834684548/ms/185.180.203.55/zs/43/srcAg/CHROME/urls/176.112.172.99/oq/0/pr/10/ct/28/sig/WIwhM5lEVP4/ondemand/CISV2Nq2wwESFAiEldjatsMBEISV2Nq2wwEYAiABGhQIhJXY2rbDARCEldjatsMBGAIgAiAEKAMwAzgCeMgRgAEE_4sU-8uT8TQ/fn/track.m3u8"
   },
   {
     "CATEGORIA": "PRINCESA_SOFIA",
@@ -39,7 +39,7 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7446920956548"
     ],
-    "URL_DIRECTA": "https://vd199.okcdn.ru/?expires=1796082796132&srcIp=20.163.63.244&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.42&type=3&sig=psl7pYVIVMc&ct=0&urls=185.226.55.54&clientType=0&zs=43&id=6714762726020&rjr=8"
+    "URL_DIRECTA": "https://vd199.okcdn.ru/?expires=1796104048090&srcIp=52.190.182.114&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.42&type=3&sig=1_22rhjhmlk&ct=0&urls=185.226.55.54&clientType=0&zs=43&id=6714762726020&rjr=8"
   },
   {
     "CATEGORIA": "PRINCESA_SOFIA",
@@ -60,6 +60,6 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7446912371332"
     ],
-    "URL_DIRECTA": "https://vd341.okcdn.ru/expires/1796082799444/clientType/0/srcIp/20.163.63.244/type/2/mid/7446912371332/id/6714749880964/ms/176.112.172.80/zs/43/srcAg/CHROME/urls/178.237.29.64/oq/0/pr/10/ct/28/sig/QHz8xuYDvEI/ondemand/CISVoLK2wwESFAiElaCytsMBEISVoLK2wwEYASABGhQIhJWgsrbDARCElaCytsMBGAEgAiADKAIwAzgCeKgHgAED8egBhZvkbyg/fn/track.m3u8"
+    "URL_DIRECTA": "https://vd601.okcdn.ru/expires/1796104051999/clientType/0/srcIp/52.190.182.114/type/2/mid/7446912371332/id/6714749880964/ms/178.237.29.64/zs/43/srcAg/CHROME/urls/176.112.172.80/oq/0/pr/10/ct/28/sig/J823ZzJpocc/ondemand/CISVoLK2wwESFAiElaCytsMBEISVoLK2wwEYASABGhQIhJWgsrbDARCElaCytsMBGAEgAiADKAIwAzgCeKgHgAED8egBhZvkbyg/fn/track.m3u8"
   }
 ]
