@@ -18,7 +18,7 @@
     "URLS_OKRU": [
       "https://ok.ru/video/5111228074601"
     ],
-    "URL_DIRECTA": "https://vd561.okcdn.ru/expires/1796103487609/srcIp/52.190.182.114/pr/10/srcAg/CHROME/rjz/43/ch/1676822812/ms/178.237.23.72/type/3/sig/QtA5_Q4FpwA/ct/8/urls/176.112.172.18/clientType/0/zs/43/id/18637034883689/rjr/8/scl/5/video/"
+    "URL_DIRECTA": "https://vd561.okcdn.ru/expires/1796148238415/srcIp/52.149.221.197/pr/10/srcAg/CHROME/rjz/43/ch/1676822812/ms/178.237.23.72/type/3/sig/T2ha3oMJj6c/ct/8/urls/176.112.172.18/clientType/0/zs/43/id/18637034883689/rjr/8/scl/5/video/"
   },
   {
     "CATEGORIA": "TINKER_BELL",
@@ -39,7 +39,7 @@
     "URLS_OKRU": [
       "https://ok.ru/video/5111154674281"
     ],
-    "URL_DIRECTA": "https://vd352.okcdn.ru/?expires=1796103491929&srcIp=52.190.182.114&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.129&type=3&sig=PrE4VTk_Uwk&ct=0&urls=176.112.172.122&clientType=0&zs=43&id=4440642751081&rjr=8"
+    "URL_DIRECTA": ""
   },
   {
     "CATEGORIA": "TINKER_BELL",
@@ -60,7 +60,7 @@
     "URLS_OKRU": [
       "https://ok.ru/video/5110948760169"
     ],
-    "URL_DIRECTA": "https://vd691.okcdn.ru/expires/1796103495858/srcIp/52.190.182.114/pr/10/srcAg/CHROME/rjz/43/ch/1676822812/ms/176.112.172.7/type/3/sig/2xQA01rZ8IA/ct/8/urls/185.180.203.83/clientType/0/zs/43/id/9437710060137/rjr/8/video/"
+    "URL_DIRECTA": ""
   },
   {
     "CATEGORIA": "TINKER_BELL",
@@ -81,7 +81,7 @@
     "URLS_OKRU": [
       "https://ok.ru/video/5110819523177"
     ],
-    "URL_DIRECTA": "https://vd305.okcdn.ru/?expires=1796103499593&srcIp=52.190.182.114&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.61&type=3&sig=3QUFqlHECak&ct=0&urls=176.112.172.81&clientType=0&zs=43&id=4440281975401&rjr=8"
+    "URL_DIRECTA": "https://vd305.okcdn.ru/?expires=1796148244647&srcIp=52.149.221.197&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.61&type=3&sig=uhoZ3z5C4a0&ct=0&urls=95.163.35.1&clientType=0&zs=43&id=4440281975401&rjr=8"
   },
   {
     "CATEGORIA": "TINKER_BELL",
@@ -102,6 +102,6 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9758154361582"
     ],
-    "URL_DIRECTA": "https://vd442.okcdn.ru/expires/1796104250001/srcIp/52.190.182.114/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/95.163.35.116/type/5/sig/2bIpIHEdZIA/ct/8/urls/185.226.55.52/clientType/0/zs/43/id/8415311825646/rjr/8/video/"
+    "URL_DIRECTA": "https://vd442.okcdn.ru/expires/1796148943407/srcIp/52.149.221.197/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/95.163.35.116/type/5/sig/5x9pq-CbZRY/ct/8/urls/185.226.55.52/clientType/0/zs/43/id/8415311825646/rjr/8/video/"
   }
 ]
