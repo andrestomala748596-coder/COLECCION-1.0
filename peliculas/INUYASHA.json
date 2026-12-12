@@ -39,7 +39,7 @@
     "URLS_OKRU": [
       "https://ok.ru/video/6989304564341"
     ],
-    "URL_DIRECTA": "https://vd377.okcdn.ru/?expires=1797080854692&srcIp=172.174.118.36&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.82&type=3&sig=xZYBjDionro&ct=0&urls=185.226.55.97&clientType=0&zs=43&id=5957341416053&rjr=8"
+    "URL_DIRECTA": "https://vd377.okcdn.ru/?expires=1797153100416&srcIp=52.156.142.115&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.82&type=3&sig=S0_QCys5TX8&ct=0&urls=95.163.35.110&clientType=0&zs=43&id=5957341416053&rjr=8"
   },
   {
     "CATEGORIA": "INUYASHA",
@@ -60,7 +60,7 @@
     "URLS_OKRU": [
       "https://ok.ru/video/6989331827317"
     ],
-    "URL_DIRECTA": "https://vd636.okcdn.ru/?expires=1797080858362&srcIp=172.174.118.36&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.33&type=5&sig=mVU1xz3Z4Aw&ct=0&urls=185.226.55.44&clientType=0&zs=43&id=5957421304437&rjr=8"
+    "URL_DIRECTA": "https://vd636.okcdn.ru/?expires=1797153105877&srcIp=52.156.142.115&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.33&type=5&sig=3aPpwOcl4Uc&ct=0&urls=176.112.172.28&clientType=0&zs=43&id=5957421304437&rjr=8"
   },
   {
     "CATEGORIA": "INUYASHA",
@@ -81,6 +81,6 @@
     "URLS_OKRU": [
       "https://ok.ru/video/6989373770357"
     ],
-    "URL_DIRECTA": "https://vd684.okcdn.ru/?expires=1797080861636&srcIp=172.174.118.36&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.0&type=5&sig=jWCPfuZi7CM&ct=0&urls=185.226.55.23&clientType=0&zs=43&id=5957528455797&rjr=8"
+    "URL_DIRECTA": "https://vd684.okcdn.ru/?expires=1797153110773&srcIp=52.156.142.115&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.0&type=5&sig=udlEVcuEJ58&ct=0&urls=185.180.203.125&clientType=0&zs=43&id=5957528455797&rjr=8"
   }
 ]

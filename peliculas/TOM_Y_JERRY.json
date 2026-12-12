@@ -18,7 +18,7 @@
     "URLS_OKRU": [
       "https://ok.ru/video/14766848412262"
     ],
-    "URL_DIRECTA": "https://vd548.okcdn.ru/expires/1797081008249/srcIp/172.174.118.36/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/185.226.55.58/type/5/sig/PdmdmFMkmNM/ct/8/urls/178.237.23.19/clientType/0/zs/43/id/15539586927206/rjr/8/scl/5/video/"
+    "URL_DIRECTA": "https://vd548.okcdn.ru/expires/1797153329237/srcIp/52.156.142.115/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/185.226.55.58/type/5/sig/H6TxYzWric8/ct/8/urls/178.237.23.19/clientType/0/zs/43/id/15539586927206/rjr/8/scl/5/video/"
   },
   {
     "CATEGORIA": "TOM_Y_JERRY",
@@ -39,7 +39,7 @@
     "URLS_OKRU": [
       "https://ok.ru/video/14766751287910"
     ],
-    "URL_DIRECTA": "https://vd714.okcdn.ru/expires/1797081011172/srcIp/172.174.118.36/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/176.112.172.30/type/5/sig/AezeGExq-zM/ct/8/urls/178.237.23.50/clientType/0/zs/43/id/15539455330918/rjr/8/video/"
+    "URL_DIRECTA": ""
   },
   {
     "CATEGORIA": "TOM_Y_JERRY",
@@ -60,7 +60,7 @@
     "URLS_OKRU": [
       "https://ok.ru/video/14766802668134"
     ],
-    "URL_DIRECTA": ""
+    "URL_DIRECTA": "https://vd672.okcdn.ru/expires/1797153336557/srcIp/52.156.142.115/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/178.237.23.23/type/5/sig/a2hOuk2AjHQ/ct/8/urls/185.180.203.18/clientType/0/zs/43/id/15539516148326/rjr/8/scl/5/video/"
   },
   {
     "CATEGORIA": "TOM_Y_JERRY",
@@ -81,7 +81,7 @@
     "URLS_OKRU": [
       "https://ok.ru/video/14766664256102"
     ],
-    "URL_DIRECTA": "https://vd633.okcdn.ru/expires/1797081017024/srcIp/172.174.118.36/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/185.180.203.30/type/5/sig/bwX3YP-trrU/ct/8/urls/178.237.23.83/clientType/0/zs/43/id/15539257739878/rjr/8/video/"
+    "URL_DIRECTA": ""
   },
   {
     "CATEGORIA": "TOM_Y_JERRY",
@@ -102,7 +102,7 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7265551387238"
     ],
-    "URL_DIRECTA": "https://vd705.okcdn.ru/expires/1797081035765/clientType/0/srcIp/172.174.118.36/type/2/mid/7265551387238/id/5922442447462/ms/176.112.172.21/zs/43/srcAg/CHROME/urls/95.163.35.15/oq/0/pr/10/ct/28/sig/JU4JbLrJMCo/ondemand/COaU0OiurAESFAjmlNDorqwBEOaU0OiurAEYAiABGhQI5pTQ6K6sARDmlNDorqwBGAIgAiAEKAMwAzgCePQIgAEEkAovW1rAMOE/fn/track.m3u8"
+    "URL_DIRECTA": "https://vd705.okcdn.ru/expires/1797153362387/clientType/0/srcIp/52.156.142.115/type/2/mid/7265551387238/id/5922442447462/ms/176.112.172.21/zs/43/srcAg/CHROME/urls/95.163.35.15/oq/0/pr/10/ct/28/sig/j91YymajTDY/ondemand/COaU0OiurAESFAjmlNDorqwBEOaU0OiurAEYAiABGhQI5pTQ6K6sARDmlNDorqwBGAIgAiAEKAMwAzgCePQIgAEEkAovW1rAMOE/fn/track.m3u8"
   },
   {
     "CATEGORIA": "TOM_Y_JERRY",
@@ -123,6 +123,6 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7265551256166"
     ],
-    "URL_DIRECTA": ""
+    "URL_DIRECTA": "https://vd533.okcdn.ru/expires/1797153366823/clientType/0/srcIp/52.156.142.115/type/2/mid/7265551256166/id/5922440284774/ms/185.226.55.43/zs/43/srcAg/CHROME/urls/95.163.35.85/oq/0/pr/10/ct/28/sig/Ysi7o0BqhPY/ondemand/COaUzOeurAESFAjmlMznrqwBEOaUzOeurAEYAiABGhQI5pTM566sARDmlMznrqwBGAIgAiAEKAMwAzgCeOwIgAEExBWkXjyVX4s/fn/track.m3u8"
   }
 ]
