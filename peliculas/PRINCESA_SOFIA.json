@@ -18,7 +18,7 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7446969977476"
     ],
-    "URL_DIRECTA": "https://vd451.okcdn.ru/expires/1797682084661/clientType/0/srcIp/40.124.217.230/type/2/mid/7446969977476/id/6714834684548/ms/185.180.203.55/zs/43/srcAg/CHROME/urls/176.112.172.99/oq/0/pr/10/ct/28/sig/kMbY5GmHxmg/ondemand/CISV2Nq2wwESFAiEldjatsMBEISV2Nq2wwEYAiABGhQIhJXY2rbDARCEldjatsMBGAIgAiAEKAMwAzgCeMgRgAEE_4sU-8uT8TQ/fn/track.m3u8"
+    "URL_DIRECTA": "https://vd451.okcdn.ru/expires/1797701408911/clientType/0/srcIp/52.165.93.67/type/2/mid/7446969977476/id/6714834684548/ms/185.180.203.55/zs/43/srcAg/CHROME/urls/176.112.172.99/oq/0/pr/10/ct/28/sig/0tUwmAJNQm4/ondemand/CISV2Nq2wwESFAiEldjatsMBEISV2Nq2wwEYAiABGhQIhJXY2rbDARCEldjatsMBGAIgAiAEKAMwAzgCeMgRgAEE_4sU-8uT8TQ/fn/track.m3u8"
   },
   {
     "CATEGORIA": "PRINCESA_SOFIA",
@@ -39,7 +39,7 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7446920956548"
     ],
-    "URL_DIRECTA": "https://vd199.okcdn.ru/?expires=1797682088673&srcIp=40.124.217.230&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.42&type=3&sig=VFW5VUJBXGQ&ct=0&urls=185.226.55.54&clientType=0&zs=43&id=6714762726020&rjr=8"
+    "URL_DIRECTA": "https://vd199.okcdn.ru/?expires=1797701412084&srcIp=52.165.93.67&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.42&type=3&sig=6S1CX4M_mNU&ct=0&urls=185.226.55.54&clientType=0&zs=43&id=6714762726020&rjr=8"
   },
   {
     "CATEGORIA": "PRINCESA_SOFIA",
@@ -60,6 +60,6 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7446912371332"
     ],
-    "URL_DIRECTA": "https://vd601.okcdn.ru/?expires=1797682092193&srcIp=40.124.217.230&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.64&type=1&sig=xm9KErM6Hj8&ct=0&urls=185.180.203.26&clientType=0&zs=43&id=6714749880964&rjr=8"
+    "URL_DIRECTA": ""
   }
 ]
