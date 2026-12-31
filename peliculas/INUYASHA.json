@@ -18,7 +18,7 @@
     "URLS_OKRU": [
       "https://ok.ru/video/6989191187061"
     ],
-    "URL_DIRECTA": "https://vd567.okcdn.ru/?expires=1798724270646&srcIp=52.225.115.17&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.79&type=5&sig=DqfGJjjPUbs&ct=0&urls=95.163.35.125&clientType=0&zs=43&id=5957255957109&rjr=8"
+    "URL_DIRECTA": "https://vd567.okcdn.ru/?expires=1798761370829&srcIp=3.42.157.47&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.79&type=5&sig=DmyDxD9-IXI&ct=0&urls=95.163.35.125&clientType=0&zs=43&id=5957255957109&rjr=8"
   },
   {
     "CATEGORIA": "INUYASHA",
@@ -39,7 +39,7 @@
     "URLS_OKRU": [
       "https://ok.ru/video/6989304564341"
     ],
-    "URL_DIRECTA": "https://vd377.okcdn.ru/?expires=1798724278110&srcIp=52.225.115.17&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.82&type=3&sig=rZvMkZxKWCU&ct=0&urls=185.226.55.97&clientType=0&zs=43&id=5957341416053&rjr=8"
+    "URL_DIRECTA": "https://vd439.okcdn.ru/?expires=1798761375411&srcIp=3.42.157.47&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.41&type=3&sig=vPnXdPBE8_c&ct=0&urls=176.112.172.82&clientType=0&zs=43&id=5957341416053&rjr=8"
   },
   {
     "CATEGORIA": "INUYASHA",
@@ -60,7 +60,7 @@
     "URLS_OKRU": [
       "https://ok.ru/video/6989331827317"
     ],
-    "URL_DIRECTA": "https://vd636.okcdn.ru/?expires=1798724286780&srcIp=52.225.115.17&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.33&type=5&sig=J1ukDdjiXrE&ct=0&urls=176.112.172.28&clientType=0&zs=43&id=5957421304437&rjr=8"
+    "URL_DIRECTA": "https://vd636.okcdn.ru/?expires=1798761379727&srcIp=3.42.157.47&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.33&type=5&sig=eIJ4R_HtZyY&ct=0&urls=176.112.172.28&clientType=0&zs=43&id=5957421304437&rjr=8"
   },
   {
     "CATEGORIA": "INUYASHA",
@@ -81,6 +81,6 @@
     "URLS_OKRU": [
       "https://ok.ru/video/6989373770357"
     ],
-    "URL_DIRECTA": "https://vd684.okcdn.ru/?expires=1798724290473&srcIp=52.225.115.17&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.0&type=5&sig=eZIuNe0YlKg&ct=0&urls=95.163.35.42&clientType=0&zs=43&id=5957528455797&rjr=8"
+    "URL_DIRECTA": ""
   }
 ]
